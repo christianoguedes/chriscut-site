@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChrisCut — editor de vídeo para desktop</title>
+  <meta name="description" content="ChrisCut é um editor de vídeo para Windows e macOS com transcrição, sugestão de cortes, legendas e integração com o Google Drive.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">ChrisCut</a>
+    <nav>
+      <a href="./" aria-current="page">Início</a>
+      <a href="privacy.html">Privacidade</a>
+      <a href="terms.html">Termos</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>ChrisCut</h1>
+    <p class="lead">Editor de vídeo para desktop (Windows e macOS) que roda inteiro no seu computador.</p>
+
+    <h2>O que o ChrisCut faz</h2>
+    <ul>
+      <li>Edição em timeline: cortes, transições, zoom e organização dos clipes.</li>
+      <li>Transcrição do áudio dos seus vídeos usando a sua própria conta da ElevenLabs.</li>
+      <li>Sugestão de cortes (gaguejos, repetições, pausas longas) usando a sua própria chave da Anthropic (Claude). Você revisa e aprova cada corte.</li>
+      <li>Geração de legendas a partir da transcrição.</li>
+      <li>Integração opcional com o Google Drive: salvar exportações no seu Drive e abrir arquivos que você escolher.</li>
+    </ul>
+
+    <h2>Como o ChrisCut usa a sua conta Google</h2>
+    <div class="card">
+      <p>O login com Google é opcional e serve só para a integração com o Google Drive. O ChrisCut pede apenas:</p>
+      <ul>
+        <li><code>drive.file</code>: acesso somente aos arquivos que o próprio ChrisCut criou no seu Drive ou que você escolheu abrir nele. O app não vê o restante do seu Drive.</li>
+        <li><code>openid</code> e <code>email</code>: para mostrar no app qual conta Google está conectada.</li>
+      </ul>
+      <p>O ChrisCut não tem servidores. Os tokens de acesso ficam só no seu computador, e nenhum dado seu é enviado ao desenvolvedor. Detalhes na <a href="privacy.html">Política de Privacidade</a>.</p>
+    </div>
+
+    <h2>Download</h2>
+    <p>Os instaladores para Windows e macOS ficam na página de versões do projeto no GitHub.</p>
+    <a class="button" href="https://github.com/christianoguedes/chris-editor-2000/releases">Baixar o ChrisCut</a>
+
+    <hr>
+
+    <h2 lang="en">About ChrisCut (English)</h2>
+    <div lang="en">
+      <p>ChrisCut is a desktop video editor for Windows and macOS that runs entirely on your computer. It offers timeline editing, audio transcription with your own ElevenLabs account, AI-suggested cuts with your own Anthropic (Claude) key, subtitle generation, and an optional Google Drive integration to save exports to your Drive and open files you pick.</p>
+      <p>Google sign-in is optional and only requests <code>drive.file</code> (files created by ChrisCut or opened by you with it), <code>openid</code> and <code>email</code>. ChrisCut has no servers: access tokens stay on your computer and none of your data is sent to the developer. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    ChrisCut · <a href="privacy.html">Política de Privacidade</a> · <a href="terms.html">Termos de Uso</a> · Contato: <a href="mailto:christianoguedes@gmail.com">christianoguedes@gmail.com</a>
+  </footer>
+</body>
+</html>
