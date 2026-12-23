@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ChrisCut — editor de vídeo para desktop</title>
-  <meta name="description" content="ChrisCut é um editor de vídeo para Windows e macOS com transcrição, sugestão de cortes, legendas e integração com o Google Drive.">
+  <meta name="description" content="ChrisCut é um editor de vídeo para Windows, macOS e Ubuntu com transcrição, sugestão de cortes, legendas e integração com o Google Drive.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,7 +19,7 @@
 
   <main>
     <h1>ChrisCut</h1>
-    <p class="lead">Editor de vídeo para desktop (Windows e macOS) que roda inteiro no seu computador.</p>
+    <p class="lead">Editor de vídeo para desktop (Windows, macOS e Ubuntu) que roda inteiro no seu computador.</p>
 
     <h2>O que o ChrisCut faz</h2>
     <ul>
@@ -40,16 +40,41 @@
       <p>O ChrisCut não tem servidores. Os tokens de acesso ficam só no seu computador, e nenhum dado seu é enviado ao desenvolvedor. Detalhes na <a href="privacy.html">Política de Privacidade</a>.</p>
     </div>
 
-    <h2>Download</h2>
-    <p>Os instaladores para Windows e macOS ficam na página de versões do projeto no GitHub.</p>
-    <a class="button" href="https://github.com/christianoguedes/chris-editor-2000/releases">Baixar o ChrisCut</a>
+    <h2 id="instalar">Instalar</h2>
+    <p>Cole uma linha no terminal do seu sistema. Ela baixa a versão mais nova, instala e abre o ChrisCut, sem aviso de segurança. Ao instalar, você aceita os <a href="terms.html">Termos de Uso</a>.</p>
+
+    <h3>Mac (Apple Silicon, M1 ou mais novo)</h3>
+    <p>Abra o <strong>Terminal</strong> e cole:</p>
+    <pre><code>curl -fsSL https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.sh | sh</code></pre>
+
+    <h3>Windows</h3>
+    <p>Abra o <strong>PowerShell</strong> (menu Iniciar, digite "PowerShell") e cole:</p>
+    <pre><code>irm https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.ps1 | iex</code></pre>
+
+    <h3>Ubuntu (26.04 ou mais novo)</h3>
+    <p>Abra o <strong>Terminal</strong> e cole (o sistema pede a sua senha):</p>
+    <pre><code>wget -qO- https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.sh | sh</code></pre>
+
+    <h3>Prefere baixar o instalador?</h3>
+    <p>O <code>.exe</code> do Windows e o <code>.dmg</code> do Mac ficam na página de versões do projeto. Baixados pelo navegador, eles mostram um aviso de segurança na primeira vez, porque não são assinados: no Windows, <strong>Mais informações → Executar assim mesmo</strong>; no Mac, clique com o botão direito no app → <strong>Abrir</strong>.</p>
+    <a class="button" href="https://github.com/christianoguedes/ChrisCut/releases/latest">Baixar o instalador</a>
+
+    <h2>Código aberto</h2>
+    <p>O ChrisCut é de código aberto, sob a <a href="https://github.com/christianoguedes/ChrisCut/blob/main/LICENSE">Licença Apache 2.0</a>. O código está no <a href="https://github.com/christianoguedes/ChrisCut">GitHub</a>.</p>
 
     <hr>
 
     <h2 lang="en">About ChrisCut (English)</h2>
     <div lang="en">
-      <p>ChrisCut is a desktop video editor for Windows and macOS that runs entirely on your computer. It offers timeline editing, audio transcription with your own ElevenLabs account, AI-suggested cuts with your own Anthropic (Claude) key, subtitle generation, and an optional Google Drive integration to save exports to your Drive and open files you pick.</p>
+      <p>ChrisCut is a desktop video editor for Windows, macOS and Ubuntu that runs entirely on your computer. It offers timeline editing, audio transcription with your own ElevenLabs account, AI-suggested cuts with your own Anthropic (Claude) key, subtitle generation, and an optional Google Drive integration to save exports to your Drive and open files you pick.</p>
       <p>Google sign-in is optional and only requests <code>drive.file</code> (files created by ChrisCut or opened by you with it), <code>openid</code> and <code>email</code>. ChrisCut has no servers: access tokens stay on your computer and none of your data is sent to the developer. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p>
+      <p><strong>Install:</strong> paste one line in your system's terminal; it downloads the newest version, installs it and opens ChrisCut, with no security warning.</p>
+      <ul>
+        <li>Mac (Apple Silicon), in Terminal: <code>curl -fsSL https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.sh | sh</code></li>
+        <li>Windows, in PowerShell: <code>irm https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.ps1 | iex</code></li>
+        <li>Ubuntu 26.04 or newer, in Terminal: <code>wget -qO- https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.sh | sh</code></li>
+      </ul>
+      <p>The <code>.exe</code> and <code>.dmg</code> installers are on the <a href="https://github.com/christianoguedes/ChrisCut/releases/latest">releases page</a>; downloaded by a browser they show a security warning the first time, because they are not signed. ChrisCut is open source under the <a href="https://github.com/christianoguedes/ChrisCut/blob/main/LICENSE">Apache License 2.0</a>.</p>
     </div>
   </main>
 

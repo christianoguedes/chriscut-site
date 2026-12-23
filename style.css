@@ -31,5 +31,8 @@ p, li { color: var(--text); }
 .button { display: inline-block; background: var(--accent); color: #0b1020; font-weight: 600; text-decoration: none; padding: 10px 18px; border-radius: 8px; margin-top: 8px; }
 hr { border: 0; border-top: 1px solid var(--border); margin: 48px 0 8px; }
 code { background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; font-size: 14px; }
+pre { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 8px 0 16px; }
+pre code { background: none; border: 0; padding: 0; font-size: 12.5px; white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; }
+li code { overflow-wrap: anywhere; }
 footer { color: var(--muted); font-size: 14px; padding-bottom: 40px; border-top: 1px solid var(--border); padding-top: 16px; }
 footer a { color: var(--muted); }
