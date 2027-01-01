@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ChrisCut — editor de vídeo para desktop</title>
-  <meta name="description" content="ChrisCut é um editor de vídeo para Windows e macOS com transcrição, sugestão de cortes, legendas e integração com o Google Drive.">
+  <meta name="description" content="ChrisCut é um editor de vídeo com IA para Windows, macOS e Ubuntu: timeline, assistente que edita junto, transcrição, sugestão de cortes, legendas e integração com o Google Drive.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,14 +19,16 @@
 
   <main>
     <h1>ChrisCut</h1>
-    <p class="lead">Editor de vídeo para desktop (Windows e macOS) que roda inteiro no seu computador.</p>
+    <p class="lead">Editor de vídeo com IA para desktop (Windows, macOS e Ubuntu) que roda no seu computador.</p>
 
     <h2>O que o ChrisCut faz</h2>
     <ul>
-      <li>Edição em timeline: cortes, transições, zoom e organização dos clipes.</li>
-      <li>Transcrição do áudio dos seus vídeos usando a sua própria conta da ElevenLabs.</li>
-      <li>Sugestão de cortes (gaguejos, repetições, pausas longas) usando a sua própria chave da Anthropic (Claude). Você revisa e aprova cada corte.</li>
-      <li>Geração de legendas a partir da transcrição.</li>
+      <li>Edição em timeline: cortes, transições, zoom, keyframes, cor, volume e áudio em várias faixas.</li>
+      <li>Um assistente de IA que edita junto com você: Claude, ChatGPT (Codex), Gemini ou OpenCode, com a sua própria conta. Cada mudança aparece na timeline e se desfaz com Ctrl+Z.</li>
+      <li>Transcrição do áudio dos seus vídeos: no próprio computador, sem internet, ou com a sua conta da ElevenLabs.</li>
+      <li>Sugestão de cortes (gaguejos, repetições, pausas longas) e edição pelo texto. Você revisa e aprova cada corte.</li>
+      <li>Legendas animadas palavra por palavra, a partir da transcrição.</li>
+      <li>Animações feitas pelo assistente: títulos, tarjas com nomes, gráficos.</li>
       <li>Integração opcional com o Google Drive: salvar exportações no seu Drive e abrir arquivos que você escolher.</li>
     </ul>
 
@@ -40,15 +42,30 @@
       <p>O ChrisCut não tem servidores. Os tokens de acesso ficam só no seu computador, e nenhum dado seu é enviado ao desenvolvedor. Detalhes na <a href="privacy.html">Política de Privacidade</a>.</p>
     </div>
 
-    <h2>Download</h2>
-    <p>Os instaladores para Windows e macOS ficam na página de versões do projeto no GitHub.</p>
-    <a class="button" href="https://github.com/christianoguedes/chris-editor-2000/releases">Baixar o ChrisCut</a>
+    <h2 id="instalar">Instalar</h2>
+    <p>Uma linha colada no terminal baixa a versão mais recente, instala e abre o ChrisCut, sem aviso de segurança do sistema. Ao instalar você aceita os <a href="terms.html">Termos de Uso</a> e a <a href="privacy.html">Política de Privacidade</a>.</p>
+
+    <h3>Windows</h3>
+    <p>Abra o <strong>PowerShell</strong> (menu Iniciar, digite "PowerShell") e cole:</p>
+    <pre><code>irm https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.ps1 | iex</code></pre>
+
+    <h3>Mac (Apple Silicon)</h3>
+    <p>Para Macs com chip da Apple (M1 ou mais novo). Abra o <strong>Terminal</strong> e cole:</p>
+    <pre><code>curl -fsSL https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.sh | sh</code></pre>
+
+    <h3>Ubuntu (26.04 ou mais novo)</h3>
+    <p>Abra o <strong>Terminal</strong> (Ctrl+Alt+T) e cole (o sistema pede a sua senha):</p>
+    <pre><code>wget -qO- https://raw.githubusercontent.com/christianoguedes/ChrisCut/main/install.sh | sh</code></pre>
+
+    <p>Prefere baixar o instalador? O <code>.exe</code> do Windows, o <code>.dmg</code> do Mac e o <code>.deb</code> do Ubuntu ficam na página de versões. Baixados pelo navegador, o Windows e o macOS mostram um aviso na primeira vez (o app não é assinado): no Windows, <strong>Mais informações → Executar assim mesmo</strong>; no Mac, botão direito no app → <strong>Abrir</strong>.</p>
+    <a class="button" href="https://github.com/christianoguedes/ChrisCut/releases">Baixar o ChrisCut</a>
 
     <hr>
 
     <h2 lang="en">About ChrisCut (English)</h2>
     <div lang="en">
-      <p>ChrisCut is a desktop video editor for Windows and macOS that runs entirely on your computer. It offers timeline editing, audio transcription with your own ElevenLabs account, AI-suggested cuts with your own Anthropic (Claude) key, subtitle generation, and an optional Google Drive integration to save exports to your Drive and open files you pick.</p>
+      <p>ChrisCut is a desktop AI video editor for Windows, macOS (Apple Silicon) and Ubuntu that runs on your computer. It offers timeline editing, an AI assistant that edits with you (Claude, ChatGPT/Codex, Gemini or OpenCode, with your own account), audio transcription on your computer or with your own ElevenLabs account, AI-suggested cuts that you review, animated subtitles, and an optional Google Drive integration to save exports to your Drive and open files you pick.</p>
+      <p>To install, paste the line for your system from the <a href="#instalar">Instalar</a> section above (PowerShell on Windows, Terminal on a Mac or on Ubuntu 26.04 or newer), or download the installer from the <a href="https://github.com/christianoguedes/ChrisCut/releases">releases page</a>.</p>
       <p>Google sign-in is optional and only requests <code>drive.file</code> (files created by ChrisCut or opened by you with it), <code>openid</code> and <code>email</code>. ChrisCut has no servers: access tokens stay on your computer and none of your data is sent to the developer. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p>
     </div>
   </main>
